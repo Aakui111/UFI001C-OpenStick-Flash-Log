@@ -51,9 +51,13 @@ RNDIS 认不出来，Windows 报 Code 28；改了 PID 认出来了，又报 Code
 
 | 文档 | 内容 |
 |---|---|
+| [docs/00-stock-firmware.md](docs/00-stock-firmware.md) | 原厂固件探明：怎么认板号、管理页能读到什么 |
 | [docs/01-hardware.md](docs/01-hardware.md) | 硬件基线、原厂分区表、为什么必须重写 GPT |
+| [docs/01b-toolchain.md](docs/01b-toolchain.md) | Windows 工具链：五个坑，全在驱动和 Python 环境 |
 | [docs/02-backup.md](docs/02-backup.md) | **动手前必做**：EDL 整机 eMMC 备份 |
+| [docs/02b-backup-scripts.md](docs/02b-backup-scripts.md) | 备份脚本细节：三层结构、交叉校验、恢复 |
 | [docs/03-flash.md](docs/03-flash.md) | lk2nd、GPT、Debian rootfs、UFI001C 专用 boot |
+| [docs/03b-os-choices.md](docs/03b-os-choices.md) | Debian / Armbian / pmOS / OpenWrt 怎么选 |
 | [docs/04-gadget-rndis.md](docs/04-gadget-rndis.md) | USB gadget：三个根因，从 Code 28 到能用 |
 | [docs/05-bridge-and-ap.md](docs/05-bridge-and-ap.md) | 板端桥接 + 热点：`wlan0` 与 `usb0` 桥到 `br0` |
 | [docs/06-pitfalls.md](docs/06-pitfalls.md) | 踩坑记录：每一条都是真实事故 |
