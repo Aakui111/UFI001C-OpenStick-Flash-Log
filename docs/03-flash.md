@@ -1,6 +1,6 @@
 # 刷机步骤
 
-> 主流程参考**酷安（Coolapk）**上的 UFI001C 刷 OpenStick 教程；下面每一步补的是实际执行时的验证点、报错和坑。
+> 主流程参考**酷安（Coolapk）**上的 410 随身 WiFi 刷机分享和 **OpenStick 官方文档**（[刷 Debian 指南](https://openstick.org/boards/ufi001/flashing/)）；完整的出处列表在 [README](../README.md#出处)。下面每一步补的是实际执行时的验证点、报错和坑。
 
 按顺序来。每一步写完都要回读确认，不要相信「脚本没报错」。
 
