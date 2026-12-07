@@ -4,7 +4,7 @@
 
 这不是一份照着敲就能成功的教程。这是我在 2026-12 月那几天真实的操作记录、失败现场和踩过的坑，脱敏后公开，希望能让下一个动手的人少掉几条命。
 
-> **配套项目**：[UFI001C-Gateway-Setup](https://github.com/Aakui111/UFI001C-Gateway-Setup) —— 刷完之后，让手机通过这块板子上网的那一半（Windows 侧的网关安装包）。
+> **配套项目**：[UFI001C-Gateway-Setup](https://github.com/Aakui111/UFI001C-Gateway-Setup) —— 刷完之后，让手机通过这块板子上网的那一半（Windows 侧的网关安装包）。两者合起来才是完整链路：手机 → 板子热点 → USB → 电脑网关 → 外网。
 
 ## 心路历程
 
