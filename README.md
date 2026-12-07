@@ -8,13 +8,26 @@
 
 ## 出处
 
-刷机的主流程**不是我自己摸出来的**，是从**酷安（Coolapk）上的一篇 UFI001C 刷 OpenStick 教程**学的。
+刷机这条路**不是我自己摸出来的**。主线来自两处：
 
-那篇教程给了整条路线：lk2nd 二级引导、OpenStick GPT、Debian rootfs、UFI001C 专用 boot、modem 固件。我是照着它做的。
+**酷安（Coolapk）** —— 最早是照着这三篇找的方向：
 
-这份文档里属于我自己的部分是：每一步的**实际回读验证**、我踩的坑（12 条，全是真实事故）、失败现场，以及到今天**还没解决**的问题（双设备互斥、1 MB/s 下行瓶颈）。
+| 帖子 | 内容 |
+|---|---|
+| [高通骁龙芯片的随身 WiFi 入门刷机教程](https://www.coolapk.com/feed/37834896?shareKey=OTQ3NWNhOTZkY2UwNjJkZjRhNDI) | 怎么看板号、备份原厂系统和分区、怎么恢复 |
+| [410 随身 WiFi 刷 OpenWrt 和 Debian 概述](https://www.coolapk.com/feed/36942430?s=YzdkMDkxNTcwZzY4YjNiYzVhegi1551) | 列出 `QRZL903` 等板型；提醒同类板的基带文件可能不同 |
+| [UFi-W-001 Debian 11 系统分享](https://www.coolapk.com/feed/38087560?shareKey=ODBmYTMzNTM3NWZmNjNjMmIxMTA~) | 启动镜像的适用板型说明 |
 
-> 原帖作者与链接：待补。（如果你就是作者，或知道原帖地址，欢迎提 issue 告诉我，我会补上。）
+**OpenStick 官方文档** —— 具体命令和工具链基本照着这里做：
+
+- [UFI001 刷 Debian 指南](https://openstick.org/boards/ufi001/flashing/)
+- [工具准备](https://openstick.org/getting-started/tools-setup/)
+- [备份与安全](https://openstick.org/getting-started/backup-safety/)
+- [UFI001 已知问题](https://openstick.org/boards/ufi001/known-problems/)
+
+这两处给了「怎么做」。这份文档里属于我自己的是：每一步的**实际回读验证**、我踩的坑（12 条，全是真实事故）、失败现场，以及到今天**还没解决**的问题（双设备互斥、1 MB/s 下行瓶颈）。
+
+> 酷安原帖需要登录才能完整阅读，链接可能随帖子状态变化。如果打不开，用帖子标题去搜。
 
 ## 心路历程
 
